@@ -1,0 +1,65 @@
+.lesson-detail {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* HEADER */
+.lesson-header {
+  text-align: center;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.lesson-header h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.lesson-header p {
+  color: #666;
+  margin-bottom: 12px;
+}
+
+/* INPUTS */
+.lesson-header input,
+.lesson-header textarea {
+  width: 100%;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTONS */
+.lesson-header button {
+  margin: 6px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.lesson-header button:first-of-type {
+  background: #527963;
+  color: white;
+}
+
+/* COMPLETE BUTTON */
+.complete-btn {
+  background: #28a745;
+  color: white;
+}
+
+.complete-btn:hover {
+  background: #218838;
+}
+
+/* MODULES */
+.modules-container {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

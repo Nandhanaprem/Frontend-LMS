@@ -1,0 +1,31 @@
+.home {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* COMMON SECTION STYLE */
+.home-section {
+  padding: 80px 8%;
+}
+
+/* HERO (CAROUSEL) */
+.hero-section {
+  padding: 0;
+}
+
+/* FEATURES */
+.features-section {
+  background: #f9fafc;
+}
+
+/* COURSES */
+.courses-section {
+  background: white;
+}
+
+
+
+/* ADD SMOOTH TRANSITION */
+.home-section {
+  transition: all 0.3s ease-in-out;
+}

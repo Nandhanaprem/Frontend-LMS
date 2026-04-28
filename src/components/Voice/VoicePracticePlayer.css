@@ -1,0 +1,148 @@
+/* MAIN CONTAINER */
+.vp-container {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+}
+
+/* TITLE */
+.vp-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* PROGRESS */
+.vp-progress {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* SENTENCE BOX (light, not thick) */
+.vp-sentence {
+  font-size: 18px;
+  padding: 10px 12px;
+  background: #f7f7f7;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* BUTTONS */
+.vp-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.vp-buttons button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #007bff;
+  color: white;
+  font-size: 14px;
+}
+
+.vp-buttons button:hover {
+  background: #0056b3;
+}
+
+/* RESULT */
+.vp-result {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f1f8ff;
+  border-radius: 8px;
+}
+
+/* EMPTY STATE */
+.vp-empty {
+  text-align: center;
+  color: gray;
+}
+
+/* ========================= */
+/* ADMIN PANEL (CLEAN LOOK) */
+/* ========================= */
+
+.admin-voice-panel {
+  margin-top: 20px;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+/* HEADER */
+.admin-voice-panel h4 {
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #333;
+}
+
+/* EACH ITEM */
+.voice-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 8px 10px;
+  margin-bottom: 6px;
+
+  background: white;
+  border-radius: 6px;
+  border: 1px solid #eee;
+}
+
+/* TEXT */
+.voice-item span {
+  font-size: 14px;
+}
+
+/* ACTION BUTTONS */
+.voice-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.voice-actions button {
+  padding: 4px 8px;
+  font-size: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #e9e9e9;
+}
+
+.voice-actions button:hover {
+  background: #dcdcdc;
+}
+
+/* DELETE BUTTON */
+.voice-actions button:last-child {
+  background: #ffe5e5;
+  color: red;
+}
+
+.voice-actions button:last-child:hover {
+  background: #ffcccc;
+}
+
+/* EDIT INPUT */
+.voice-item input {
+  padding: 5px;
+  font-size: 13px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 60%;
+}
+
+/* SAVE / CANCEL */
+.voice-item button {
+  margin-left: 5px;
+}

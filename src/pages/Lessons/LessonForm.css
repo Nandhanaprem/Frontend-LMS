@@ -1,0 +1,95 @@
+
+/* ================= OUTER WRAPPER ================= */
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 14px 0;
+  width: 100%;
+}
+
+/* ================= GLASS FORM CARD ================= */
+.lesson-form {
+  width: 100%;
+  max-width: 650px;
+
+  padding: 20px;
+
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(200, 200, 200, 0.4);
+  border-radius: 14px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  align-items: stretch;   /* 🔥 important for clean alignment */
+}
+
+/* ================= TITLE ================= */
+.lesson-form h3 {
+  margin: 0;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ================= INPUTS ================= */
+.lesson-form input,
+.lesson-form textarea {
+  width: 100%;
+  box-sizing: border-box;   /* 🔥 FIX ALIGNMENT */
+
+  padding: 10px 12px;
+
+  border-radius: 8px;
+  border: 1px solid #ddd;
+
+  font-size: 14px;
+  outline: none;
+
+  transition: 0.2s ease;
+}
+
+/* focus effect */
+.lesson-form input:focus,
+.lesson-form textarea:focus {
+  border-color: #647bb2;
+  box-shadow: 0 0 0 3px rgba(100, 123, 178, 0.15);
+}
+
+/* ================= TEXTAREA ================= */
+.lesson-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* ================= BUTTON ================= */
+.lesson-form button {
+  width: 100%;
+  padding: 10px;
+
+  background: #647bb2;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* hover */
+.lesson-form button:hover {
+  background: #4b5f91;
+}
+
+/* disabled */
+.lesson-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+

@@ -1,0 +1,91 @@
+/* Page background + centering */
+.progress-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f4ff, #e6ecff);
+  padding: 20px;
+}
+
+/* Main card */
+.progress-card {
+  width: 100%;
+  max-width: 500px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* Heading */
+.progress-card h2 {
+  margin-bottom: 5px;
+}
+
+.subtext {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Boxes */
+.progress-box {
+  background: #f9faff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.progress-box h3 {
+  margin-bottom: 8px;
+}
+
+/* Progress bar */
+.bar {
+  width: 100%;
+  height: 10px;
+  background: #ddd;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  transition: width 0.5s ease-in-out;
+}
+
+/* Course list */
+.course-item {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.course-title {
+  font-weight: 600;
+}
+
+/* Completed text */
+.completed {
+  color: green;
+  font-weight: bold;
+}
+
+.course-percent {
+  color: #333;
+}
+
+/* Loading & error */
+.loading {
+  text-align: center;
+  font-size: 18px;
+}
+
+.error {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+}

@@ -1,0 +1,87 @@
+.student-detail-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* 🔹 HEADER */
+.student-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  padding: 8px 12px;
+  border: none;
+  background: #0ea5e9;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.role {
+  display: inline-block;
+  margin-top: 5px;
+  background: #22c55e;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+/* 🔹 PROGRESS */
+.progress-section {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.progress-card {
+  flex: 1;
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* 🔹 PROGRESS BAR */
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #cbd5f5;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #3b82f6;
+  border-radius: 10px;
+}
+
+/* 🔹 QUIZ */
+.quiz-section {
+  margin-top: 20px;
+}
+
+.quiz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.quiz-card {
+  background: #e0f2fe;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.quiz-card .date {
+  font-size: 12px;
+  color: gray;
+}

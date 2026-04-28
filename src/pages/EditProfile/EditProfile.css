@@ -1,0 +1,36 @@
+.edit-container {
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+  background: #f5f6fa;
+  min-height: 80vh;
+}
+
+.edit-box {
+  background: white;
+  padding: 30px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.edit-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.edit-box input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.edit-box button {
+  width: 100%;
+  padding: 10px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}

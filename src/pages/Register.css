@@ -1,0 +1,106 @@
+/* src/pages/Register.css */
+
+/* Full page styling */
+.register-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Page heading */
+.register-page h1 {
+  color: #2a5298;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+/* Form container */
+.login-form {
+  background: #fff;
+  padding: 30px 25px;
+  width: 300px;
+  border: 2px solid #2a5298;
+  border-radius: 20px; /* Rounded corners for the form */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.login-form:hover {
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Form title */
+.login-form h2 {
+  text-align: center;
+  color: #2a5298;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* Input container box */
+.input-box {
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 12px; /* Rounded input box */
+  padding: 2px; /* small padding around input */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: #fff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Input fields inside the box */
+.input-box input {
+  width: 100%;
+  padding: 12px 15px;
+  border: none; /* Remove default input border */
+  font-size: 15px;
+  outline: none;
+}
+
+/* Focus effect on the box */
+.input-box input:focus {
+  border-color: #2a5298;
+  box-shadow: 0 0 5px rgba(42, 82, 152, 0.5);
+}
+
+/* Submit button */
+.login-form button {
+  width: 100%;
+  padding: 14px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 12px; /* Rounded button */
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.login-form button:hover {
+  background: #1e3c72;
+}
+
+/* Link / message below form */
+.register-page p {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #333;
+  text-align: center;
+}
+
+.register-page p a {
+  color: #2a5298;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-page p a:hover {
+  text-decoration: underline;
+}

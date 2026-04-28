@@ -1,0 +1,148 @@
+/* PAGE */
+.courses-page {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+/* TITLE */
+.courses-page h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #1e1e1e;
+}
+
+/* ADD COURSE BUTTON */
+.add-course-btn {
+  margin-bottom: 35px;
+  padding: 10px 22px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.add-course-btn:hover {
+  background: #218838;
+  transform: translateY(-1px);
+}
+
+/* GRID */
+.levels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* CARD */
+.level-card {
+  background: #ffffff;
+  padding: 28px 22px;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.06);
+  transition: all 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.level-card:hover {
+  transform: translateY(-5px);
+  border-color: #007bff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* LEVEL BADGE */
+.level-badge {
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  background: #007bff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  display: inline-block;
+}
+
+/* COURSE TITLE */
+.course-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1e1e1e;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* DESCRIPTION */
+.course-desc {
+  font-size: 15px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+/* VIEW LESSONS BUTTON */
+.view-lessons-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  background: #334151;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 10px;
+}
+
+.view-lessons-btn:hover {
+  background: #0056b3;
+}
+
+/* ADMIN ACTIONS */
+.admin-actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* EDIT BUTTON */
+.edit-btn {
+  background: transparent;
+  color: #007bff;
+  border: 1px solid #007bff;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.edit-btn:hover {
+  background: #007bff;
+  color: white;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  background: transparent;
+  color: #dc3545;
+  border: 1px solid #dc3545;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.delete-btn:hover {
+  background: #dc3545;
+  color: white;
+}

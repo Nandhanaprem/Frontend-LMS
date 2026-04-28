@@ -1,0 +1,104 @@
+/* ================= MODULE CARD WRAPPER ================= */
+.module-card {
+  width: 100%;
+  max-width: 520px;
+
+  margin: 12px auto;
+  padding: 14px;
+
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  transition: 0.2s ease;
+}
+
+/* hover effect */
+.module-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= TITLE ================= */
+.module-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
+}
+
+/* ================= EDIT MODE ================= */
+.module-edit {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.module-edit input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* ================= MEDIA WRAPPER ================= */
+.module-card video,
+.module-card audio {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.module-card video {
+  max-height: 240px;
+  background: #000;
+  object-fit: contain;
+}
+
+/* ================= PDF ================= */
+.module-card a {
+  display: block;
+  text-align: center;
+  font-size: 14px;
+  color: #2563eb;
+  text-decoration: none;
+  padding: 6px;
+  border-radius: 6px;
+  background: #f3f6ff;
+}
+
+/* ================= QUIZ BUTTON ================= */
+.module-card button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ================= ACTION BUTTONS ================= */
+.module-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* edit button */
+.module-actions button:first-child {
+  background: #4caf50;
+  color: white;
+}
+
+/* delete button */
+.module-actions button:last-child {
+  background: #884444;
+  color: white;
+}
+
+.module-actions button:hover {
+  opacity: 0.9;
+}

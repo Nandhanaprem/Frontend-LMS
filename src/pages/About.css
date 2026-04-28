@@ -1,0 +1,158 @@
+.about-container {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+/* ================= FLEX SECTIONS ================= */
+.about-section,
+.welcome-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 70px;
+  gap: 40px;
+}
+
+/* ================= LEFT TEXT ================= */
+.about-left,
+.welcome-left {
+  flex: 1;
+}
+
+.about-left h1,
+.welcome-left h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+  color: #2c5364;
+}
+
+.about-left p,
+.welcome-left p {
+  line-height: 1.8;
+  color: #555;
+  font-size: 15px;
+}
+
+/* ================= RIGHT IMAGE ================= */
+.about-right,
+.welcome-right {
+  flex: 1;
+  text-align: center;
+}
+
+.about-right img,
+.welcome-right img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+/* Image hover */
+.about-right img:hover,
+.welcome-right img:hover {
+  transform: scale(1.05);
+}
+
+/* ================= MISSION ================= */
+.mission-section {
+  text-align: center;
+  margin-bottom: 70px;
+  padding: 40px 20px;
+  background: linear-gradient(to right, #6c9eaf, #41636e);
+  color: white;
+  border-radius: 15px;
+}
+
+.mission-section h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.mission-section p {
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* ================= FEATURES ================= */
+.features-section {
+  text-align: center;
+}
+
+.features-section h2 {
+  margin-bottom: 35px;
+  font-size: 32px;
+  color: #203a43;
+}
+
+/* ================= CARDS GRID (3 PER ROW) ================= */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* ================= CARD STYLE ================= */
+.card {
+  background: #f5f7fa;
+  padding: 30px 20px;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  cursor: pointer;
+}
+
+/* Hover Effect */
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  background: linear-gradient(to right, #e3f2fd, #d0e7ff);
+}
+
+/* Card Title */
+.card h3 {
+  margin-bottom: 10px;
+  color: #2c5364;
+  font-size: 18px;
+}
+
+/* Card Text */
+.card p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-section,
+  .welcome-section {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .about-left h1,
+  .welcome-left h2 {
+    font-size: 26px;
+  }
+
+  .features-section h2 {
+    font-size: 24px;
+  }
+}

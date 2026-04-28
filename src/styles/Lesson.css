@@ -1,0 +1,49 @@
+.lessons-page {
+  padding: 20px;
+}
+
+.lesson-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.lesson-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.lesson-form button {
+  background: #007bff;
+  color: white;
+  padding: 10px;
+  border: none;
+}
+
+.lesson-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 15px;
+}
+
+.lesson-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  background: white;
+}
+
+.lesson-card iframe {
+  margin-top: 10px;
+}
+
+.lesson-card audio {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.lesson-card a {
+  display: block;
+  margin-top: 10px;
+  color: blue;
+}

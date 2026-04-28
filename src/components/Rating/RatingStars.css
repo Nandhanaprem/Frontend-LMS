@@ -1,0 +1,132 @@
+/* ===== OVERLAY ===== */
+.rating-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  backdrop-filter: blur(6px);
+}
+
+/* ===== MODAL ===== */
+.rating-modal {
+  background: #fff;
+  width: 420px;
+  padding: 25px 22px;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  animation: pop 0.25s ease;
+  text-align: center;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ===== BOX ===== */
+.rating-box {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ===== TITLE ===== */
+.rating-box h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+/* ===== ERROR TEXT ===== */
+.error-text {
+  color: red;
+  font-size: 13px;
+}
+
+/* ===== STARS (STRAIGHT LINE) ===== */
+.rating-stars {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.rating-stars span {
+  font-size: 34px;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.rating-stars span:hover {
+  transform: scale(1.25);
+}
+
+/* ===== TEXTAREA ===== */
+.rating-box textarea {
+  width: 100%;
+  height: 90px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  resize: none;
+  font-size: 14px;
+  outline: none;
+}
+
+/* ===== BUTTON WRAPPER (CENTERED STACK) ===== */
+.rating-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+/* ===== SUBMIT BUTTON (MAIN CTA) ===== */
+.submit-btn {
+  width: 100%;
+  max-width: 240px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  background: linear-gradient(135deg, #527963, #3e5d4c);
+  color: white;
+  box-shadow: 0 8px 20px rgba(82, 121, 99, 0.25);
+  transition: all 0.2s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(82, 121, 99, 0.35);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== SKIP BUTTON (CLEAN TEXT BUTTON) ===== */
+.skip-btn {
+  background: transparent;
+  border: none;
+  color: #777;
+  font-size: 13px;
+  cursor: pointer;
+  text-decoration: underline;
+  transition: color 0.2s ease;
+}
+
+.skip-btn:hover {
+  color: #333;
+}

@@ -1,0 +1,169 @@
+/* ===== CONTAINER ===== */
+.quiz-container {
+  width: 100%;
+  max-width: 650px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+/* ===== QUESTION ===== */
+.quiz-question-text {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+/* ===== OPTIONS ===== */
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+/* ===== OPTION CARD ===== */
+.option-card {
+  width: 100%;
+  max-width: 550px;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 16px 20px;
+
+  border: 2px solid #ddd;
+  border-radius: 12px;
+
+  background: white;
+  cursor: pointer;
+
+  transition: 0.25s ease;
+}
+
+/* HOVER */
+.option-card:hover {
+  border-color: #2563eb;
+  background: #f9fbff;
+  transform: scale(1.02);
+}
+
+/* KEY */
+.option-key {
+  font-weight: bold;
+  font-size: 16px;
+  background: #eee;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+/* TEXT */
+.option-text {
+  flex: 1;
+  text-align: left;
+}
+
+/* CORRECT */
+.option-card.correct {
+  background: #22c55e;
+  color: white;
+  border-color: #16a34a;
+}
+
+/* WRONG */
+.option-card.wrong {
+  background: #ef4444;
+  color: white;
+  border-color: #dc2626;
+}
+
+/* NEXT BUTTON */
+.next-btn {
+  margin-top: 30px;
+  padding: 12px 28px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.next-btn:hover {
+  background: #1e40af;
+}
+
+.next-btn:disabled {
+  background: gray;
+}
+
+/* ===== ADMIN VIEW ===== */
+.quiz-admin-item {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 18px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  text-align: left;
+}
+
+/* IMPORTANT: scoped inputs */
+.quiz-admin-item textarea,
+.quiz-admin-item input,
+.quiz-admin-item select {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 8px;
+}
+
+/* OPTIONS */
+/* ===== ADMIN ACTION BUTTONS ===== */
+.admin-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+/* COMMON BUTTON STYLE */
+.admin-actions button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+/* EDIT */
+.edit-btn {
+  background: #f59e0b;
+  color: white;
+}
+.edit-btn:hover {
+  background: #d97706;
+}
+
+/* DELETE */
+.delete-btn {
+  background: #e35e5e;
+  color: white;
+}
+.delete-btn:hover {
+  background: #ad4545;
+}
+
+/* SAVE */
+.save-btn {
+  background: #46c775;
+  color: white;
+}
+.save-btn:hover {
+  background: #16a34a;
+}
+
+/* CANCEL */
+.cancel-btn {
+  background: #6b7280;
+  color: white;
+}
+.cancel-btn:hover {
+  background: #4b5563;
+}
