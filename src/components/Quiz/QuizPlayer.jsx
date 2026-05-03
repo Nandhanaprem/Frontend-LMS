@@ -25,12 +25,11 @@ export default function QuizPlayer({ quizzes = [], moduleId, user }) {
 
   const token = localStorage.getItem("access_token");
 
-  // ================= EMPTY =================
+
   if (!quizzes.length) {
     return <p style={{ textAlign: "center" }}>No questions available</p>;
   }
 
-  // ================= ADMIN VIEW =================
   if (isAdmin) {
     const handleDelete = async (id) => {
       if (!window.confirm("Delete this question?")) return;
@@ -121,7 +120,7 @@ export default function QuizPlayer({ quizzes = [], moduleId, user }) {
                   <option value="D">D</option>
                 </select>
 
-                      <div className="admin-actions">
+      <div className="admin-actions">
         <button className="save-btn" onClick={handleUpdate}>
           Save
         </button>
@@ -159,29 +158,30 @@ export default function QuizPlayer({ quizzes = [], moduleId, user }) {
     );
   }
 
-  // ================= STUDENT VIEW =================
+  //STUDENT VIEW 
+
   const q = quizzes[index];
 
-  // ✅ REMOVE EMPTY OPTIONS
+  
   const options = [
     { key: "A", value: q.option_a },
     { key: "B", value: q.option_b },
     { key: "C", value: q.option_c },
     { key: "D", value: q.option_d },
-  ].filter((opt) => opt.value && opt.value.trim() !== "");
+  ].filter((opt) => opt.value && opt.value.trim() !== "");  //REMOVE EMPTY OPTION 
 
-  // ✅ SELECT ANSWER
-  const handleSelect = (key) => {
-    if (selected) return;
+  // SELECT ANS
+  const handleSelect = (key) => {  //sect the opt
+    if (selected) return;  // user can selct only 1 opt
 
-    setSelected(key);
+    setSelected(key); // store current selected opt
 
     const updated = [...answers];
     updated[index] = key;
     setAnswers(updated);
   };
 
-  // ✅ NEXT QUESTION
+  // NEXT QUESTION
   const next = () => {
     if (selected === null) return;
 
@@ -193,7 +193,7 @@ export default function QuizPlayer({ quizzes = [], moduleId, user }) {
     }
   };
 
-  // ✅ RESULT
+  //  RESULT
   if (showResult) {
     const score = answers.filter(
       (a, i) => a === quizzes[i]?.correct_option
