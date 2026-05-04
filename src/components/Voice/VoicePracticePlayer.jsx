@@ -28,7 +28,7 @@ export default function VoicePracticePlayer({ module, token, refresh }) {
   const practice = practices[index];
   const sentence = practice.word_or_sentence;
 
-  // 🔊 PLAY
+  
   const speak = () => {
     if (practice.audio_url) {
       new Audio(practice.audio_url).play();
@@ -39,7 +39,6 @@ export default function VoicePracticePlayer({ module, token, refresh }) {
     }
   };
 
-  // 🗑 DELETE (FIXED)
   const handleDelete = async (id) => {
     try {
       await fetch(`${BACKEND_URL}/api/voice/${id}/`, {
@@ -49,19 +48,19 @@ export default function VoicePracticePlayer({ module, token, refresh }) {
         },
       });
 
-      refresh?.(); // ✅ no reload
+      refresh?.(); 
     } catch (err) {
       console.error(err);
     }
   };
 
-  // ✏️ START EDIT
+  
   const startEdit = (p) => {
     setEditId(p.id);
     setEditText(p.word_or_sentence);
   };
 
-  // 💾 SAVE EDIT
+  //  SAVE EDIT
   const saveEdit = async () => {
     try {
       await fetch(`${BACKEND_URL}/api/voice/${editId}/`, {
@@ -83,7 +82,7 @@ export default function VoicePracticePlayer({ module, token, refresh }) {
     }
   };
 
-  // 🎤 RECORD (UNCHANGED)
+  //  RECORD 
   const startRecording = () => {
     const SpeechRecognition =
       window.SpeechRecognition || window.webkitSpeechRecognition;
