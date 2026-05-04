@@ -168,13 +168,13 @@ export default function QuizPlayer({ quizzes = [], moduleId, user }) {
     { key: "B", value: q.option_b },
     { key: "C", value: q.option_c },
     { key: "D", value: q.option_d },
-  ].filter((opt) => opt.value && opt.value.trim() !== "");  //REMOVE EMPTY OPTION 
+  ].filter((opt) => opt.value && opt.value.trim() !== "");  
 
   // SELECT ANS
-  const handleSelect = (key) => {  //sect the opt
-    if (selected) return;  // user can selct only 1 opt
+  const handleSelect = (key) => {  
+    if (selected) return;  
 
-    setSelected(key); // store current selected opt
+    setSelected(key); 
 
     const updated = [...answers];
     updated[index] = key;
@@ -228,8 +228,8 @@ export default function QuizPlayer({ quizzes = [], moduleId, user }) {
                 ${selected && isSelected && !isCorrect ? "wrong" : ""}
               `}
             >
-              <span className="option-key">{opt.key}</span> // show all options like A,B,C,D
-              <span className="option-text">{opt.value}</span> // Disply tthe crct ans
+              <span className="option-key">{opt.key}</span>
+              <span className="option-text">{opt.value}</span> 
             </button>
           );
         })}
