@@ -228,8 +228,8 @@ export default function QuizPlayer({ quizzes = [], moduleId, user }) {
                 ${selected && isSelected && !isCorrect ? "wrong" : ""}
               `}
             >
-              <span className="option-key">{opt.key}</span>
-              <span className="option-text">{opt.value}</span>
+              <span className="option-key">{opt.key}</span> // show all options like A,B,C,D
+              <span className="option-text">{opt.value}</span> // Disply tthe crct ans
             </button>
           );
         })}
