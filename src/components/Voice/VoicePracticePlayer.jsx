@@ -84,57 +84,88 @@ export default function VoicePracticePlayer({ module, token, refresh }) {
 
   //  RECORD 
   const startRecording = () => {
-    const SpeechRecognition =
-      window.SpeechRecognition || window.webkitSpeechRecognition;
+  const SpeechRecognition =
+    window.SpeechRecognition || window.webkitSpeechRecognition;
 
-    if (!SpeechRecognition) {
-      alert("Speech recognition not supported");
-      return;
+  if (!SpeechRecognition) {
+    alert("Speech recognition not supported");
+    return;
+  }
+
+  const recognition = new SpeechRecognition();
+  recognition.lang = "de-DE";
+
+  let hasResult = false; // track if we got speech
+
+  setLoading(true);
+  recognition.start();
+
+  // ⏱️ Timeout fallback (e.g., 5 seconds)
+  const timeout = setTimeout(() => {
+    if (!hasResult) {
+      recognition.stop();
+      setLoading(false);
+      alert("No voice detected. Please try again.");
     }
+  }, 5000);
 
-    const recognition = new SpeechRecognition();
-    recognition.lang = "de-DE";
+  recognition.onresult = async (event) => {
+    hasResult = true;
+    clearTimeout(timeout);
 
-    setLoading(true);
-    recognition.start();
+    const spoken = event.results[0][0].transcript;
 
-    recognition.onresult = async (event) => {
-      const spoken = event.results[0][0].transcript;
+    try {
+      const res = await fetch(`${BACKEND_URL}/api/voice-attempts/`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${token}`,
+        },
+        body: JSON.stringify({
+          voice_practice: practice.id,
+          expected_text: sentence,
+          spoken_text: spoken,
+        }),
+      });
 
-      try {
-        const res = await fetch(`${BACKEND_URL}/api/voice-attempts/`, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Authorization: `Bearer ${token}`,
-          },
-          body: JSON.stringify({
-            voice_practice: practice.id,
-            expected_text: sentence,
-            spoken_text: spoken,
-          }),
-        });
+      const data = await res.json();
+      setResult(data);
 
-        const data = await res.json();
-        setResult(data);
+      const updated = [...answers];
+      updated[index] = data.is_correct;
+      setAnswers(updated);
 
-        const updated = [...answers];
-        updated[index] = data.is_correct;
-        setAnswers(updated);
-
-        if (data.is_correct) {
-          setTimeout(() => next(), 1500);
-        } else {
-          if (!retry) setRetry(true);
-          else setTimeout(() => next(), 1500);
-        }
-      } catch (err) {
-        console.error(err);
-      } finally {
-        setLoading(false);
+      if (data.is_correct) {
+        setTimeout(() => next(), 1500);
+      } else {
+        if (!retry) setRetry(true);
+        else setTimeout(() => next(), 1500);
       }
-    };
+    } catch (err) {
+      console.error(err);
+    } finally {
+      setLoading(false);
+    }
   };
+
+  // ❗ Handle errors (important!)
+  recognition.onerror = (event) => {
+    clearTimeout(timeout);
+    console.error("Speech recognition error:", event.error);
+    setLoading(false);
+    alert("Error capturing voice. Please try again.");
+  };
+
+  // ❗ Handle end (when user says nothing)
+  recognition.onend = () => {
+    clearTimeout(timeout);
+    if (!hasResult) {
+      setLoading(false);
+      alert("No speech detected.");
+    }
+  };
+};
 
   const next = () => {
     setRetry(false);

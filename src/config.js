@@ -2,6 +2,6 @@
 
 
 
-const BACKEND_URL = "http://localhost:8000";
+const BACKEND_URL = "https://germantutor.pythonanywhere.com";
 
 export default BACKEND_URL;
