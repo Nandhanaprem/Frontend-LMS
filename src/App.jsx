@@ -23,12 +23,13 @@ import QuizResultsPage from "./pages/admin/QuizResultsPage";
 import AdminDashboard from "./pages/Dashboard/AdminDashboard";
 import StudentDetailPage from "./pages/admin/StudentDetailPage";
 
+
 // PROFILE
 import Profile from "./pages/Profile/Profile";
 import EditProfile from "./pages/EditProfile/EditProfile";
 import Settings from "./pages/Settings/Settings";
 import ChangePassword from "./pages/Settings/ForgotPassword";
-
+import BuyCourse from "./pages/Course/BuyCourse";
 // Progress
 import MyProgress from "./pages/Settings/MyProgress";
 
@@ -114,6 +115,14 @@ function Layout({ user, setUser, theme, setTheme }) {
             </ProtectedRoute>
           }
         />
+        <Route
+            path="/buy-course/:id"
+            element={
+              <ProtectedRoute allowedRoles={["admin", "instructor", "student"]}>
+                <BuyCourse user={user} />
+              </ProtectedRoute>
+            }
+            />
 
        
 

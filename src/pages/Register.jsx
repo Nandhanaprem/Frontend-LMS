@@ -77,7 +77,7 @@ export default function Register() {
 
   return (
     <div className="register-page">
-      <h1>Welcome to German LMS 🇩🇪</h1>
+      <h1>Welcome to German LMS </h1>
 
       <form onSubmit={handleSubmit} className="login-form">
         <h2>Student Registration</h2>
